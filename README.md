@@ -10,6 +10,22 @@ Email: zefirov_andrey@ya.ru · Портфолио: [Habr Career](https://career.
 
 ---
 
+
+
+## Направления экспертизы
+
+Подробные технические страницы с архитектурными схемами, рабочими процессами, технологическим стеком и инженерными задачами:
+
+| Направление | Содержание |
+|---|---|
+| [Geospatial AI & Distributed GIS Architecture](directions/geospatial-ai-architecture.md) | Архитектура платформ, микросервисы, очереди, хранилища и вычислительные workers |
+| [LiDAR Processing & Point Cloud Engineering](directions/lidar-processing.md) | LAS/LAZ, PDAL, SMRF, DTM, HAG и геометрические признаки |
+| [UAV Photogrammetry & GNSS Geodesy](directions/uav-photogrammetry-geodesy.md) | RTK/PPK/PPP, RTKLIB, gLAB, OpenDroneMap и контроль точности |
+| [Geospatial Machine Learning](directions/geospatial-machine-learning.md) | Myria3D, RandLA-Net, подготовка датасетов, обучение и inference |
+| [Enterprise GIS & Digital Twins](directions/enterprise-gis-digital-twins.md) | PostGIS, GeoServer, OGC, корпоративные ГИС и 3D/4D-модели |
+
+---
+
 ## Профессиональный профиль
 
 Архитектор ГИС и инженер геопространственных решений с **20-летним опытом** разработки и развития корпоративных геоинформационных систем для энергетики, нефтегазовой отрасли и инфраструктурных проектов.
