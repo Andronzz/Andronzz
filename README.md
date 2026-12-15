@@ -16,7 +16,7 @@ Email: zefirov_andrey@ya.ru · Портфолио: [Habr Career](https://career.
 
 Работаю на пересечении **Enterprise GIS, Geospatial Data Engineering, LiDAR, UAV Photogrammetry и Machine Learning**. Сочетаю архитектурное проектирование крупных корпоративных платформ с практической разработкой вычислительных конвейеров обработки пространственных данных.
 
-Ключевая специализация — полный технологический цикл геопространственных решений: от геодезической подготовки исходных данных и фотограмметрии до обработки облаков точек, извлечения признаков, ML-классификации и интеграции результатов в ГИС.
+Ключевая специализация — полный технологический цикл геопространственных решений: от геодезической подготовки исходных данных и фотограмметрии до обработки облаков точек, подготовки обучающих выборок, обучения ML-моделей, инференса и интеграции результатов в ГИС.
 
 **Профессиональные роли:** Geospatial AI Architect · GIS Solutions Architect · Technical Lead · LiDAR / Geospatial Data Engineer.
 
@@ -29,7 +29,7 @@ Email: zefirov_andrey@ya.ru · Портфолио: [Habr Career](https://career.
 | LiDAR Processing | LAS/LAZ, PDAL, LASpy, ASPRS, фильтрация, классификация, DTM/DSM, HAG, геометрические признаки облаков точек |
 | UAV Photogrammetry | OpenDroneMap, OpenSfM, OpenMVS, ортофотопланы, DSM/DTM, плотные облака точек |
 | Geodesy | RTK, PPK, PPP, RTKLIB, gLAB, обработка GNSS-наблюдений и подготовка геопривязки фотограмметрических проектов |
-| Geospatial ML | RandLA-Net, Myria3D, PyTorch, PyTorch Lightning, подготовка обучающих выборок, point-cloud features, валидация и постобработка |
+| Geospatial ML | Myria3D, RandLA-Net, PyTorch, PyTorch Lightning, подготовка датасетов, обучение, валидация, инференс и постобработка point-cloud моделей |
 | Backend & Distributed Processing | Python, Celery, Redis, очереди задач, микросервисная архитектура, асинхронная обработка |
 | Spatial Infrastructure | PostgreSQL, PostGIS, MinIO / S3, Docker, Linux, WSL, CI/CD |
 | Web GIS & 3D | GeoServer, OGC WMS/WFS/WMTS, MapLibre GL JS, OpenLayers, CityJSON |
@@ -40,7 +40,7 @@ Email: zefirov_andrey@ya.ru · Портфолио: [Habr Career](https://career.
 
 **Роль: архитектор решения и ведущий разработчик R&D-пайплайна.**
 
-Разработка технологической платформы обработки данных аэросъёмки и LiDAR для обследования протяжённых инфраструктурных объектов и подготовки данных для автоматизированного выявления объектов и дефектов ЛЭП.
+Разработка технологической платформы обработки данных аэросъёмки и LiDAR для обследования протяжённых инфраструктурных объектов и автоматизированного анализа объектов и дефектов ЛЭП.
 
 **Геодезия и фотограмметрия**
 - Обработка GNSS-данных с использованием RTK, PPK и PPP: RTKLIB, rnx2rtkp, gLAB.
@@ -63,11 +63,13 @@ Email: zefirov_andrey@ya.ru · Портфолио: [Habr Career](https://career.
 - MinIO (S3) для хранения исходных и производных материалов.
 - Docker-контейнеризация вычислительного окружения.
 
-**ML и анализ облаков точек**
-- Работа с point-cloud ML, включая Myria3D и RandLA-Net.
-- Подготовка обучающих данных и признаков из LiDAR: HAG, Linearity, Planarity, Verticality, RGB и Intensity.
-- Эксперименты с балансировкой классов, обучением, оценкой качества и постобработкой результатов.
-- Исследование подходов к классификации объектов инфраструктуры и выявлению аномалий.
+**ML: полный цикл подготовки данных, обучения и инференса**
+- Реализация полного ML-контура для классификации облаков точек: подготовка и разметка обучающих данных, формирование признаков, обучение моделей, валидация, инференс и постобработка предсказаний.
+- Работа с архитектурами point-cloud deep learning, включая Myria3D и RandLA-Net.
+- Подготовка признаков LiDAR: HAG, Linearity, Planarity, Verticality, RGB и Intensity.
+- Подготовка обучающих выборок, настройка классов и sampling/oversampling для работы с дисбалансом данных.
+- Обучение и оценка моделей на отложенных данных с анализом метрик качества.
+- Применение обученных моделей для инференса на новых облаках точек и последующая обработка результатов классификации.
 
 **Технологии:** Python 3.12, PDAL 2.9.3, GDAL 3.12, LAS/LAZ, RTKLIB, gLAB, OpenDroneMap, PyTorch, Myria3D, RandLA-Net, Celery, Redis, PostgreSQL/PostGIS, MinIO, Docker.
 
@@ -94,7 +96,7 @@ Email: zefirov_andrey@ya.ru · Портфолио: [Habr Career](https://career.
 - Автоматизация фотограмметрии на OpenDroneMap.
 - Docker-контейнеризация и воспроизводимое окружение обработки.
 - Подготовка ортофотопланов и цифровых моделей рельефа.
-- Заявленная планово-высотная точность конечных продуктов — 2–5 см.
+- **Достигнутая планово-высотная точность конечных продуктов — 2–5 см.**
 
 ## Опыт работы
 
@@ -132,14 +134,14 @@ Email: zefirov_andrey@ya.ru · Портфолио: [Habr Career](https://career.
 
 **Geospatial AI & GIS Solutions Architect with 20 years of experience** in enterprise GIS architecture, geospatial data engineering, energy infrastructure and digital transformation.
 
-I combine enterprise-scale GIS leadership with hands-on engineering of geospatial processing and AI workflows. My work spans GNSS geodesy (RTK/PPK/PPP), UAV photogrammetry, LiDAR point-cloud processing, machine learning and production data platforms.
+I combine enterprise-scale GIS leadership with hands-on engineering of end-to-end geospatial processing and AI workflows. My work spans GNSS geodesy (RTK/PPK/PPP), UAV photogrammetry, LiDAR point-cloud processing, machine learning and production data platforms.
 
 **Core expertise**
 - Enterprise GIS architecture, PostGIS and large-scale spatial data platforms.
 - LiDAR processing with PDAL: ground classification, DTM, HAG and geometric point-cloud features.
 - UAV photogrammetry with OpenDroneMap, OpenSfM and OpenMVS.
 - GNSS workflows using RTKLIB and gLAB (RTK/PPK/PPP).
-- Point-cloud machine learning with Myria3D, RandLA-Net and PyTorch.
+- End-to-end point-cloud ML workflows: dataset preparation, feature engineering, model training, validation, inference and prediction post-processing with Myria3D, RandLA-Net and PyTorch.
 - Production architecture with Python, Celery, Redis, Docker, PostgreSQL/PostGIS and MinIO.
 - Technical leadership, R&D architecture and migration of enterprise GIS platforms.
 
